@@ -1,0 +1,3 @@
+# Whales platform demo
+
+99 static HTML pages with the original five whale stories, 12 demonstration modules, GR/grants, mock participant Maria Petrova and clickable scenarios. The synthetic profile and all new metrics are fictional. No personal data collection, authorization, payments, external API calls, live news or AI generation. New modules use flat relative .html paths for existing static hosting. Run node tests/platform.contract.mjs in whales or node tests/whales.contract.mjs in Solo-Pr. Deployment uses the existing community container and deploy/cms-only-vps.sh. Verify /whales, /whales/programs.html, /whales/my.html, /whales/book.html and all linked scenarios. No new services.
